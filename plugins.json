@@ -1,1 +1,24 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
+        "fileHash": "sha256-23da02f9b3cc1ee1e376fdaa9e0d50c48b9b15ffb0c24d93fe8de8be85cda389",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Ercument-Demir/pevek-eklentileri",
+        "fileSize": 132360,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Ercument-Demir"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Documentary"
+        ],
+        "version": 12004,
+        "internalName": "Dizilla",
+        "description": "Dizilla (roketdizi.life) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/Ercument-Demir/pevek-eklentileri/builds/Dizilla.cs3",
+        "name": "Dizilla"
+    }
+]
