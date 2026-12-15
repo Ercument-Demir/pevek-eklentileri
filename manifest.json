@@ -1,0 +1,30 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "Ercument-Demir",
+  "scrapers": [
+    {
+      "id": "dizilla",
+      "name": "Dizilla",
+      "description": "roketdizi.life — Pêvek ile üretildi",
+      "version": "12.0.4",
+      "author": "Ercument-Demir",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dizilla.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=roketdizi.life&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
